@@ -1,0 +1,10 @@
+[package]
+name = "fieldsim"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+license = "MIT"
+description = "嘉立创 EDA 三维仿真插件：按真实铜皮给 PCB 走线做三维电磁仿真"
+repository = "https://github.com/Mozelle-33/jlc-field-sim"
+
+[dependencies]
